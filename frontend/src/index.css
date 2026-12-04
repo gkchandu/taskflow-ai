@@ -1,0 +1,56 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+:root[data-theme="light"] {
+  --bg-color: #eae7df;
+  --sidebar-bg: #FAF9F5;
+  --card-bg: #FAF9F5;
+  --text-primary: #292B2A;
+  --text-secondary: #77766F;
+  --border-color: #DCD8CF;
+  --hover-bg: #F0EEE8;
+  --active-bg: #E5E1D7;
+  --active-color: #536B79;
+  --shadow: 0 2px 12px rgba(40, 40, 30, 0.05);
+}
+
+:root[data-theme="dark"] {
+  --bg-color: #101522;
+  --sidebar-bg: #171e2e;
+  --card-bg: #171e2e;
+  --text-primary: #f1f5f9;
+  --text-secondary: #9aa6ba;
+  --border-color: #293246;
+  --hover-bg: #222c40;
+  --active-bg: #25345c;
+  --active-color: #8ba5ff;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-color);
+  color: var(--text-primary);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}

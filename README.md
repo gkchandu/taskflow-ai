@@ -267,7 +267,7 @@ The backend test suite has passed all 6 tests, and the frontend lint and product
 
 ## Author
 
-**Chandu G**
+**G K CHANDRAKALA**
 
 GitHub: https://github.com/gkchandu
 
